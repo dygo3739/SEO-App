@@ -65,10 +65,10 @@
     },
     {
       "topic": "how long should wedding vows be",
-      "uses": 14,
+      "uses": 15,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-11-25T18:31:22.659Z"
+      "lastRun": "2026-12-12T01:17:38.674Z"
     },
     {
       "topic": "wedding vow renewal ideas",
@@ -107,6 +107,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-12T01:17:38.674Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-12T01:17:38.677Z"
+        },
+        {
+          "msg": "Topic: \"how long should wedding vows be\" (used 14x before)",
+          "type": "info",
+          "time": "2026-12-12T01:17:38.680Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-12T01:17:38.680Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
+          "type": "info",
+          "time": "2026-12-12T01:17:38.680Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-12T01:17:39.170Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.170Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.170Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.172Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.390Z"
+        },
+        {
+          "msg": "Found 64 published posts",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.391Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.392Z"
+        },
+        {
+          "msg": "  Posts (3): \"How Long Should Wedding Vows Be The Perfect Length Guide For Your Big Day\", \"How Long Should Wedding Vows Be The Perfect Length Guide For Your Big Day 2\", \"Writing Your Own Wedding Vows Essential Tips For Heartfelt Personal Vows\"",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.392Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Callback Literary Callback In Vows\", \"Glossary/Pet Name In Vows\", \"Glossary/Call And Response Vows\"",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.392Z"
+        },
+        {
+          "msg": "Writing article for \"how long should wedding vows be\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-12T01:17:39.392Z"
+        }
+      ],
+      "topic": "how long should wedding vows be",
+      "tierId": 4,
+      "keyword": "how long should wedding vows be",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chvx3XCvK8TfjdrP3FcJm\"}",
+      "finishedAt": "2026-12-12T01:17:39.487Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-11T01:17:39.621Z",
@@ -8645,92 +8731,6 @@
       "internalTermLinks": 3,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CeedKUhNKsLxkDgZBYe2i\"}",
       "finishedAt": "2026-09-02T12:39:13.073Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-01T13:17:54.305Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-01T13:17:54.309Z"
-        },
-        {
-          "msg": "Topic: \"writing your own wedding vows tips\" (used 7x before)",
-          "type": "info",
-          "time": "2026-09-01T13:17:54.312Z"
-        },
-        {
-          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
-          "type": "info",
-          "time": "2026-09-01T13:17:54.313Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
-          "type": "info",
-          "time": "2026-09-01T13:17:54.313Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-01T13:17:54.920Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-01T13:17:54.920Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-01T13:17:54.920Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-01T13:17:54.922Z"
-        },
-        {
-          "msg": "Found 51 glossary terms",
-          "type": "info",
-          "time": "2026-09-01T13:17:55.146Z"
-        },
-        {
-          "msg": "Found 62 published posts",
-          "type": "info",
-          "time": "2026-09-01T13:17:55.149Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-01T13:17:55.150Z"
-        },
-        {
-          "msg": "  Posts (3): \"Writing Your Own Wedding Vows Essential Tips For Heartfelt Personal Vows\", \"7 Essential Writing Your Own Wedding Vows Tips That Actually Work\", \"Why Writing Your Own Wedding Vows Is Harder Than People Expect\"",
-          "type": "info",
-          "time": "2026-09-01T13:17:55.150Z"
-        },
-        {
-          "msg": "  Terms (3): \"Glossary/Callback Literary Callback In Vows\", \"Glossary/Pet Name In Vows\", \"Glossary/Call And Response Vows\"",
-          "type": "info",
-          "time": "2026-09-01T13:17:55.150Z"
-        },
-        {
-          "msg": "Writing article for \"writing your own wedding vows tips\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-01T13:17:55.150Z"
-        }
-      ],
-      "topic": "writing your own wedding vows tips",
-      "tierId": 4,
-      "keyword": "writing your own wedding vows tips",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 3,
-      "internalTermLinks": 3,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CecnTkKUsyNmCD3f2HeD5\"}",
-      "finishedAt": "2026-09-01T13:17:55.405Z"
     }
   ]
 }
