@@ -93,10 +93,10 @@
     },
     {
       "topic": "emotional wedding vows",
-      "uses": 14,
+      "uses": 15,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-11-29T16:49:29.707Z"
+      "lastRun": "2026-12-16T03:34:12.759Z"
     },
     {
       "topic": "writing your own wedding vows tips",
@@ -107,6 +107,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-16T03:34:12.759Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-16T03:34:12.762Z"
+        },
+        {
+          "msg": "Topic: \"emotional wedding vows\" (used 14x before)",
+          "type": "info",
+          "time": "2026-12-16T03:34:12.765Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-16T03:34:12.765Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
+          "type": "info",
+          "time": "2026-12-16T03:34:12.766Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-16T03:34:13.360Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.360Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.360Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.362Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.448Z"
+        },
+        {
+          "msg": "Found 64 published posts",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.456Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.458Z"
+        },
+        {
+          "msg": "  Posts (3): \"How To Write Emotional Wedding Vows That Touch Every Heart\", \"Writing Your Own Wedding Vows Essential Tips For Heartfelt Personal Vows\", \"Personal Wedding Vows How To Write Vows That Truly Reflect Your Heart\"",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.458Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Callback Literary Callback In Vows\", \"Glossary/Pet Name In Vows\", \"Glossary/Call And Response Vows\"",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.458Z"
+        },
+        {
+          "msg": "Writing article for \"emotional wedding vows\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-16T03:34:13.458Z"
+        }
+      ],
+      "topic": "emotional wedding vows",
+      "tierId": 4,
+      "keyword": "emotional wedding vows",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4hhCvfSx8Ap5ep55AEy\"}",
+      "finishedAt": "2026-12-16T03:34:13.595Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-15T04:43:20.249Z",
@@ -8645,92 +8731,6 @@
       "internalTermLinks": 0,
       "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cen9j3BPSmqHALZ3TmMoi\"}",
       "finishedAt": "2026-09-06T12:02:06.877Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-05T11:44:19.274Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-05T11:44:19.277Z"
-        },
-        {
-          "msg": "Topic: \"short wedding vows\" (used 8x before)",
-          "type": "info",
-          "time": "2026-09-05T11:44:19.280Z"
-        },
-        {
-          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
-          "type": "info",
-          "time": "2026-09-05T11:44:19.280Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
-          "type": "info",
-          "time": "2026-09-05T11:44:19.280Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-05T11:44:19.907Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-05T11:44:19.907Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-05T11:44:19.907Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-05T11:44:19.909Z"
-        },
-        {
-          "msg": "Found 62 published posts",
-          "type": "info",
-          "time": "2026-09-05T11:44:20.346Z"
-        },
-        {
-          "msg": "Found 51 glossary terms",
-          "type": "info",
-          "time": "2026-09-05T11:44:20.535Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-05T11:44:20.536Z"
-        },
-        {
-          "msg": "  Posts (3): \"Short Wedding Vows How To Say Everything In Just A Few Perfect Words\", \"Short Wedding Vows That Say Everything Beautiful Examples And Writing Tips\", \"Writing Your Own Wedding Vows Essential Tips For Heartfelt Personal Vows\"",
-          "type": "info",
-          "time": "2026-09-05T11:44:20.536Z"
-        },
-        {
-          "msg": "  Terms (3): \"Glossary/Callback Literary Callback In Vows\", \"Glossary/Pet Name In Vows\", \"Glossary/Call And Response Vows\"",
-          "type": "info",
-          "time": "2026-09-05T11:44:20.536Z"
-        },
-        {
-          "msg": "Writing article for \"short wedding vows\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-05T11:44:20.536Z"
-        }
-      ],
-      "topic": "short wedding vows",
-      "tierId": 4,
-      "keyword": "short wedding vows",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 3,
-      "internalTermLinks": 3,
-      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CekEZXm9drY7ak1QKhdRS\"}",
-      "finishedAt": "2026-09-05T11:44:20.814Z"
     }
   ]
 }
