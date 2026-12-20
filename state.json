@@ -23,10 +23,10 @@
     },
     {
       "topic": "short wedding vows",
-      "uses": 15,
+      "uses": 16,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-12-05T16:54:30.333Z"
+      "lastRun": "2026-12-20T14:10:46.354Z"
     },
     {
       "topic": "funny wedding vows",
@@ -107,6 +107,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-20T14:10:46.354Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-20T14:10:46.356Z"
+        },
+        {
+          "msg": "Topic: \"short wedding vows\" (used 15x before)",
+          "type": "info",
+          "time": "2026-12-20T14:10:46.358Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-20T14:10:46.358Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
+          "type": "info",
+          "time": "2026-12-20T14:10:46.358Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-20T14:10:46.925Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-20T14:10:46.925Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-20T14:10:46.925Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-20T14:10:46.926Z"
+        },
+        {
+          "msg": "Found 0 glossary terms",
+          "type": "info",
+          "time": "2026-12-20T14:10:47.089Z"
+        },
+        {
+          "msg": "Found 0 published posts",
+          "type": "info",
+          "time": "2026-12-20T14:10:47.091Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-20T14:10:47.092Z"
+        },
+        {
+          "msg": "  Posts (0): none",
+          "type": "info",
+          "time": "2026-12-20T14:10:47.092Z"
+        },
+        {
+          "msg": "  Terms (0): none",
+          "type": "info",
+          "time": "2026-12-20T14:10:47.092Z"
+        },
+        {
+          "msg": "Writing article for \"short wedding vows\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-20T14:10:47.092Z"
+        }
+      ],
+      "topic": "short wedding vows",
+      "tierId": 4,
+      "keyword": "short wedding vows",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 0,
+      "internalTermLinks": 0,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiD7UHXx5fJCZL5hSGMY2\"}",
+      "finishedAt": "2026-12-20T14:10:47.222Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-19T13:56:00.431Z",
@@ -8635,92 +8721,6 @@
       "internalTermLinks": 0,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CewfqT2ngg4pupniR5o7q\"}",
       "finishedAt": "2026-09-11T12:42:19.384Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-10T12:47:40.079Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-10T12:47:40.083Z"
-        },
-        {
-          "msg": "Topic: \"wedding vows for her\" (used 8x before)",
-          "type": "info",
-          "time": "2026-09-10T12:47:40.086Z"
-        },
-        {
-          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
-          "type": "info",
-          "time": "2026-09-10T12:47:40.087Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
-          "type": "info",
-          "time": "2026-09-10T12:47:40.087Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-10T12:47:40.650Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-10T12:47:40.650Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-10T12:47:40.650Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-10T12:47:40.652Z"
-        },
-        {
-          "msg": "Found 62 published posts",
-          "type": "info",
-          "time": "2026-09-10T12:47:41.301Z"
-        },
-        {
-          "msg": "Found 51 glossary terms",
-          "type": "info",
-          "time": "2026-09-10T12:47:41.592Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-10T12:47:41.593Z"
-        },
-        {
-          "msg": "  Posts (3): \"Writing Your Own Wedding Vows Essential Tips For Heartfelt Personal Vows\", \"Personal Wedding Vows How To Write Vows That Truly Reflect Your Heart\", \"Unique Wedding Vows How To Write Vows That Are Truly Yours\"",
-          "type": "info",
-          "time": "2026-09-10T12:47:41.593Z"
-        },
-        {
-          "msg": "  Terms (3): \"Glossary/Callback Literary Callback In Vows\", \"Glossary/Pet Name In Vows\", \"Glossary/Call And Response Vows\"",
-          "type": "info",
-          "time": "2026-09-10T12:47:41.593Z"
-        },
-        {
-          "msg": "Writing article for \"wedding vows for her\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-10T12:47:41.594Z"
-        }
-      ],
-      "topic": "wedding vows for her",
-      "tierId": 4,
-      "keyword": "wedding vows for her",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 3,
-      "internalTermLinks": 3,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CeunSJZiXBXazDWKKXFPe\"}",
-      "finishedAt": "2026-09-10T12:47:41.794Z"
     }
   ]
 }
