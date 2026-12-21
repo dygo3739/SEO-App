@@ -30,10 +30,10 @@
     },
     {
       "topic": "funny wedding vows",
-      "uses": 15,
+      "uses": 16,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-12-06T16:53:51.377Z"
+      "lastRun": "2026-12-21T17:42:50.228Z"
     },
     {
       "topic": "traditional wedding vows",
@@ -107,6 +107,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-21T17:42:50.228Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-21T17:42:50.230Z"
+        },
+        {
+          "msg": "Topic: \"funny wedding vows\" (used 15x before)",
+          "type": "info",
+          "time": "2026-12-21T17:42:50.232Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-21T17:42:50.232Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
+          "type": "info",
+          "time": "2026-12-21T17:42:50.232Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-21T17:42:50.879Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-21T17:42:50.879Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-21T17:42:50.880Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-21T17:42:50.881Z"
+        },
+        {
+          "msg": "Found 0 glossary terms",
+          "type": "info",
+          "time": "2026-12-21T17:42:51.015Z"
+        },
+        {
+          "msg": "Found 0 published posts",
+          "type": "info",
+          "time": "2026-12-21T17:42:51.019Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-21T17:42:51.019Z"
+        },
+        {
+          "msg": "  Posts (0): none",
+          "type": "info",
+          "time": "2026-12-21T17:42:51.019Z"
+        },
+        {
+          "msg": "  Terms (0): none",
+          "type": "info",
+          "time": "2026-12-21T17:42:51.019Z"
+        },
+        {
+          "msg": "Writing article for \"funny wedding vows\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-21T17:42:51.020Z"
+        }
+      ],
+      "topic": "funny wedding vows",
+      "tierId": 4,
+      "keyword": "funny wedding vows",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 0,
+      "internalTermLinks": 0,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFHT8mFV4H2GxGhbMjUc\"}",
+      "finishedAt": "2026-12-21T17:42:51.116Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-20T14:10:46.354Z",
@@ -8635,92 +8721,6 @@
       "internalTermLinks": 3,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CeyWbDmtDzCwfGWBozg8i\"}",
       "finishedAt": "2026-09-12T12:02:16.261Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-11T12:42:18.353Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-11T12:42:18.355Z"
-        },
-        {
-          "msg": "Topic: \"how long should wedding vows be\" (used 8x before)",
-          "type": "info",
-          "time": "2026-09-11T12:42:18.358Z"
-        },
-        {
-          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
-          "type": "info",
-          "time": "2026-09-11T12:42:18.358Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
-          "type": "info",
-          "time": "2026-09-11T12:42:18.358Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-11T12:42:18.952Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-11T12:42:18.952Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-11T12:42:18.952Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-11T12:42:18.954Z"
-        },
-        {
-          "msg": "Found 0 glossary terms",
-          "type": "info",
-          "time": "2026-09-11T12:42:19.200Z"
-        },
-        {
-          "msg": "Found 0 published posts",
-          "type": "info",
-          "time": "2026-09-11T12:42:19.202Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-11T12:42:19.202Z"
-        },
-        {
-          "msg": "  Posts (0): none",
-          "type": "info",
-          "time": "2026-09-11T12:42:19.202Z"
-        },
-        {
-          "msg": "  Terms (0): none",
-          "type": "info",
-          "time": "2026-09-11T12:42:19.202Z"
-        },
-        {
-          "msg": "Writing article for \"how long should wedding vows be\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-11T12:42:19.203Z"
-        }
-      ],
-      "topic": "how long should wedding vows be",
-      "tierId": 4,
-      "keyword": "how long should wedding vows be",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 0,
-      "internalTermLinks": 0,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CewfqT2ngg4pupniR5o7q\"}",
-      "finishedAt": "2026-09-11T12:42:19.384Z"
     }
   ]
 }
