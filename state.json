@@ -37,10 +37,10 @@
     },
     {
       "topic": "traditional wedding vows",
-      "uses": 15,
+      "uses": 16,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-12-07T21:33:49.198Z"
+      "lastRun": "2026-12-22T15:40:10.850Z"
     },
     {
       "topic": "non religious wedding vows",
@@ -107,6 +107,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-22T15:40:10.850Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-22T15:40:10.853Z"
+        },
+        {
+          "msg": "Topic: \"traditional wedding vows\" (used 15x before)",
+          "type": "info",
+          "time": "2026-12-22T15:40:10.856Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-22T15:40:10.856Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
+          "type": "info",
+          "time": "2026-12-22T15:40:10.856Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-22T15:40:11.334Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-22T15:40:11.334Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-22T15:40:11.334Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-22T15:40:11.336Z"
+        },
+        {
+          "msg": "Found 64 published posts",
+          "type": "info",
+          "time": "2026-12-22T15:40:11.837Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-22T15:40:12.046Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-22T15:40:12.047Z"
+        },
+        {
+          "msg": "  Posts (3): \"Traditional Vs Personal Wedding Vows\", \"Traditional Wedding Vows Meaning\", \"Traditional Wedding Vows Timeless Words For Your Sacred Moment\"",
+          "type": "info",
+          "time": "2026-12-22T15:40:12.047Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Callback Literary Callback In Vows\", \"Glossary/Pet Name In Vows\", \"Glossary/Call And Response Vows\"",
+          "type": "info",
+          "time": "2026-12-22T15:40:12.047Z"
+        },
+        {
+          "msg": "Writing article for \"traditional wedding vows\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-22T15:40:12.048Z"
+        }
+      ],
+      "topic": "traditional wedding vows",
+      "tierId": 4,
+      "keyword": "traditional wedding vows",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiH1ub9NtbCCC8dKyasLm\"}",
+      "finishedAt": "2026-12-22T15:40:12.152Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-21T17:42:50.228Z",
@@ -8635,92 +8721,6 @@
       "internalTermLinks": 0,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011Cf1VidSWuaVpg6kjhKbKk\"}",
       "finishedAt": "2026-09-13T13:12:01.354Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-12T12:02:15.288Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-12T12:02:15.291Z"
-        },
-        {
-          "msg": "Topic: \"wedding vow renewal ideas\" (used 8x before)",
-          "type": "info",
-          "time": "2026-09-12T12:02:15.295Z"
-        },
-        {
-          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
-          "type": "info",
-          "time": "2026-09-12T12:02:15.295Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
-          "type": "info",
-          "time": "2026-09-12T12:02:15.295Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-12T12:02:15.757Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-12T12:02:15.757Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-12T12:02:15.757Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-12T12:02:15.759Z"
-        },
-        {
-          "msg": "Found 51 glossary terms",
-          "type": "info",
-          "time": "2026-09-12T12:02:16.069Z"
-        },
-        {
-          "msg": "Found 62 published posts",
-          "type": "info",
-          "time": "2026-09-12T12:02:16.070Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-12T12:02:16.072Z"
-        },
-        {
-          "msg": "  Posts (3): \"25 Romantic Wedding Vow Renewal Ideas To Reignite Your Love Story\", \"Wedding Vow Renewal Ideas 15 Beautiful Ways To Celebrate Your Everlasting Love\", \"Wedding Vow Renewal Ideas 15 Beautiful Ways To Celebrate Your Enduring Love\"",
-          "type": "info",
-          "time": "2026-09-12T12:02:16.072Z"
-        },
-        {
-          "msg": "  Terms (3): \"Glossary/Destination Wedding Ceremony\", \"Glossary/Vow Renewal\", \"Glossary/Micro Wedding\"",
-          "type": "info",
-          "time": "2026-09-12T12:02:16.072Z"
-        },
-        {
-          "msg": "Writing article for \"wedding vow renewal ideas\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-12T12:02:16.072Z"
-        }
-      ],
-      "topic": "wedding vow renewal ideas",
-      "tierId": 4,
-      "keyword": "wedding vow renewal ideas",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 3,
-      "internalTermLinks": 3,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CeyWbDmtDzCwfGWBozg8i\"}",
-      "finishedAt": "2026-09-12T12:02:16.261Z"
     }
   ]
 }
