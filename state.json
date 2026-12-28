@@ -79,10 +79,10 @@
     },
     {
       "topic": "unique wedding vows",
-      "uses": 15,
+      "uses": 16,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-12-13T23:35:57.388Z"
+      "lastRun": "2026-12-28T18:45:53.548Z"
     },
     {
       "topic": "simple wedding vows",
@@ -107,6 +107,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2026-12-28T18:45:53.548Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2026-12-28T18:45:53.551Z"
+        },
+        {
+          "msg": "Topic: \"unique wedding vows\" (used 15x before)",
+          "type": "info",
+          "time": "2026-12-28T18:45:53.554Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2026-12-28T18:45:53.555Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
+          "type": "info",
+          "time": "2026-12-28T18:45:53.555Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
+          "type": "warn",
+          "time": "2026-12-28T18:45:54.204Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2026-12-28T18:45:54.204Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2026-12-28T18:45:54.204Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2026-12-28T18:45:54.205Z"
+        },
+        {
+          "msg": "Found 65 published posts",
+          "type": "info",
+          "time": "2026-12-28T18:45:56.043Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2026-12-28T18:45:56.299Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2026-12-28T18:45:56.300Z"
+        },
+        {
+          "msg": "  Posts (3): \"Unique Wedding Vows How To Write Vows That Are Truly Yours\", \"How To Write Unique Wedding Vows That Capture Your Love Story\", \"Unique Wedding Vows 25 Ideas To Make Your Ceremony Unforgettable\"",
+          "type": "info",
+          "time": "2026-12-28T18:45:56.300Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Callback Literary Callback In Vows\", \"Glossary/Pet Name In Vows\", \"Glossary/Call And Response Vows\"",
+          "type": "info",
+          "time": "2026-12-28T18:45:56.300Z"
+        },
+        {
+          "msg": "Writing article for \"unique wedding vows\" (competition: unknown)...",
+          "type": "info",
+          "time": "2026-12-28T18:45:56.300Z"
+        }
+      ],
+      "topic": "unique wedding vows",
+      "tierId": 4,
+      "keyword": "unique wedding vows",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUcvaW5ABuN8pqKeGfCx\"}",
+      "finishedAt": "2026-12-28T18:45:56.476Z"
+    },
     {
       "status": "error",
       "startedAt": "2026-12-27T15:11:13.161Z",
@@ -8635,92 +8721,6 @@
       "internalTermLinks": 3,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CfCnkhzw3HTbbJVXevPZ5\"}",
       "finishedAt": "2026-09-19T12:21:57.601Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-18T12:48:59.935Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-18T12:48:59.938Z"
-        },
-        {
-          "msg": "Topic: \"wedding vow examples\" (used 9x before)",
-          "type": "info",
-          "time": "2026-09-18T12:48:59.941Z"
-        },
-        {
-          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
-          "type": "info",
-          "time": "2026-09-18T12:48:59.941Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
-          "type": "info",
-          "time": "2026-09-18T12:48:59.942Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-18T12:49:00.594Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-18T12:49:00.594Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-18T12:49:00.594Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-18T12:49:00.596Z"
-        },
-        {
-          "msg": "Found 51 glossary terms",
-          "type": "info",
-          "time": "2026-09-18T12:49:01.045Z"
-        },
-        {
-          "msg": "Found 62 published posts",
-          "type": "info",
-          "time": "2026-09-18T12:49:01.048Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-18T12:49:01.049Z"
-        },
-        {
-          "msg": "  Posts (3): \"Romantic Wedding Vows Examples\", \"Beautiful Wedding Vow Examples To Inspire Your Perfect Promise\", \"Non Religious Wedding Vows Beautiful Examples Writing Tips For Secular Ceremonies\"",
-          "type": "info",
-          "time": "2026-09-18T12:49:01.049Z"
-        },
-        {
-          "msg": "  Terms (3): \"Glossary/Destination Wedding Ceremony\", \"Glossary/Micro Wedding\", \"Glossary\"",
-          "type": "info",
-          "time": "2026-09-18T12:49:01.049Z"
-        },
-        {
-          "msg": "Writing article for \"wedding vow examples\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-18T12:49:01.049Z"
-        }
-      ],
-      "topic": "wedding vow examples",
-      "tierId": 4,
-      "keyword": "wedding vow examples",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 3,
-      "internalTermLinks": 3,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CfAw1V49qhNVUp2zNKMSm\"}",
-      "finishedAt": "2026-09-18T12:49:01.294Z"
     }
   ]
 }
