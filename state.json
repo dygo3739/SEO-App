@@ -9,10 +9,10 @@
     },
     {
       "topic": "wedding vow examples",
-      "uses": 16,
+      "uses": 17,
       "lastKd": null,
       "lastScore": null,
-      "lastRun": "2026-12-18T14:47:55.196Z"
+      "lastRun": "2027-01-02T15:11:46.814Z"
     },
     {
       "topic": "personal wedding vows",
@@ -107,6 +107,92 @@
     }
   ],
   "runs": [
+    {
+      "status": "error",
+      "startedAt": "2027-01-02T15:11:46.814Z",
+      "logs": [
+        {
+          "msg": "Loading state...",
+          "type": "info",
+          "time": "2027-01-02T15:11:46.817Z"
+        },
+        {
+          "msg": "Topic: \"wedding vow examples\" (used 16x before)",
+          "type": "info",
+          "time": "2027-01-02T15:11:46.819Z"
+        },
+        {
+          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
+          "type": "info",
+          "time": "2027-01-02T15:11:46.819Z"
+        },
+        {
+          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
+          "type": "info",
+          "time": "2027-01-02T15:11:46.819Z"
+        },
+        {
+          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
+          "type": "warn",
+          "time": "2027-01-02T15:11:47.489Z"
+        },
+        {
+          "msg": "Fetching internal link sources...",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.489Z"
+        },
+        {
+          "msg": "Fetching post sitemap...",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.489Z"
+        },
+        {
+          "msg": "Fetching glossary terms sitemap...",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.491Z"
+        },
+        {
+          "msg": "Found 51 glossary terms",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.712Z"
+        },
+        {
+          "msg": "Found 66 published posts",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.715Z"
+        },
+        {
+          "msg": "Internal links selected:",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.716Z"
+        },
+        {
+          "msg": "  Posts (3): \"Romantic Wedding Vows Examples\", \"Beautiful Wedding Vow Examples To Inspire Your Perfect Promise\", \"Non Religious Wedding Vows Beautiful Examples Writing Tips For Secular Ceremonies\"",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.716Z"
+        },
+        {
+          "msg": "  Terms (3): \"Glossary/Destination Wedding Ceremony\", \"Glossary/Micro Wedding\", \"Glossary\"",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.716Z"
+        },
+        {
+          "msg": "Writing article for \"wedding vow examples\" (competition: unknown)...",
+          "type": "info",
+          "time": "2027-01-02T15:11:47.716Z"
+        }
+      ],
+      "topic": "wedding vow examples",
+      "tierId": 4,
+      "keyword": "wedding vow examples",
+      "kd": null,
+      "vol": null,
+      "score": null,
+      "internalPostLinks": 3,
+      "internalTermLinks": 3,
+      "error": "Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cidoe2jjH4avHkMsWwJ73\"}",
+      "finishedAt": "2027-01-02T15:11:47.839Z"
+    },
     {
       "status": "error",
       "startedAt": "2027-01-01T16:28:42.343Z",
@@ -8630,92 +8716,6 @@
       "internalTermLinks": 3,
       "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CfNLZTDPQs3TczmjELDUR\"}",
       "finishedAt": "2026-09-24T13:24:23.985Z"
-    },
-    {
-      "status": "error",
-      "startedAt": "2026-09-23T13:29:09.664Z",
-      "logs": [
-        {
-          "msg": "Loading state...",
-          "type": "info",
-          "time": "2026-09-23T13:29:09.668Z"
-        },
-        {
-          "msg": "Topic: \"non religious wedding vows\" (used 9x before)",
-          "type": "info",
-          "time": "2026-09-23T13:29:09.671Z"
-        },
-        {
-          "msg": "Active tier: 4 — Authority (KD<=100, vol>=1000)",
-          "type": "info",
-          "time": "2026-09-23T13:29:09.671Z"
-        },
-        {
-          "msg": "Fetching search volume for 8 variants (niche: personalized wedding vow writing, vow coaching, and ceremony wording)...",
-          "type": "info",
-          "time": "2026-09-23T13:29:09.671Z"
-        },
-        {
-          "msg": "DataForSEO skipped (DataForSEO /keywords_data/google_ads/search_volume/live HTTP 402) - using topic as keyword",
-          "type": "warn",
-          "time": "2026-09-23T13:29:10.151Z"
-        },
-        {
-          "msg": "Fetching internal link sources...",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.152Z"
-        },
-        {
-          "msg": "Fetching post sitemap...",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.152Z"
-        },
-        {
-          "msg": "Fetching glossary terms sitemap...",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.153Z"
-        },
-        {
-          "msg": "Found 0 glossary terms",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.464Z"
-        },
-        {
-          "msg": "Found 0 published posts",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.466Z"
-        },
-        {
-          "msg": "Internal links selected:",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.467Z"
-        },
-        {
-          "msg": "  Posts (0): none",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.467Z"
-        },
-        {
-          "msg": "  Terms (0): none",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.467Z"
-        },
-        {
-          "msg": "Writing article for \"non religious wedding vows\" (competition: unknown)...",
-          "type": "info",
-          "time": "2026-09-23T13:29:10.467Z"
-        }
-      ],
-      "topic": "non religious wedding vows",
-      "tierId": 4,
-      "keyword": "non religious wedding vows",
-      "kd": null,
-      "vol": null,
-      "score": null,
-      "internalPostLinks": 0,
-      "internalTermLinks": 0,
-      "error": "Anthropic API HTTP 404: {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-sonnet-4-20250514\"},\"request_id\":\"req_011CfLT7fui6SEuyatREKQTR\"}",
-      "finishedAt": "2026-09-23T13:29:10.812Z"
     }
   ]
 }
